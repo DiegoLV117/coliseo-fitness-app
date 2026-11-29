@@ -1,0 +1,32 @@
+# Java / Maven
+target/
+*.class
+*.log
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Secretos: NUNCA subir credenciales reales
+.env
+backend/src/main/resources/application-local.properties
+
+# Sistema
+.DS_Store
+Thumbs.db
+node_modules/
+
+# Flutter / Dart
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/pubspec.lock
+mobile/android/local.properties
+mobile/android/.gradle/
+mobile/ios/Pods/
