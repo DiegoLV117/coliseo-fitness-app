@@ -467,7 +467,7 @@ class _RutinaSheetState extends State<_RutinaSheet> {
               Expanded(
                 child: DropdownButtonFormField<int>(
                   isExpanded: true,
-                  value: f.ejercicioId,
+                  initialValue: f.ejercicioId,
                   decoration: decoracion('Ejercicio', compacta: true),
                   dropdownColor: Colores.tarjeta,
                   items: [
@@ -493,7 +493,7 @@ class _RutinaSheetState extends State<_RutinaSheet> {
               Expanded(
                 flex: 3,
                 child: DropdownButtonFormField<int>(
-                  value: f.dia,
+                  initialValue: f.dia,
                   decoration: decoracion('Día', compacta: true),
                   dropdownColor: Colores.tarjeta,
                   items: [
